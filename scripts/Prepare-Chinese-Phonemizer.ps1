@@ -1,4 +1,15 @@
-﻿$ErrorActionPreference = 'Stop'
+﻿# ============================================================================
+#  FLYINGWAVES TTS PRO
+#  Flyandance JZ @ 2026
+#  Copyright (C) 2026 Flyandance JZ
+#  ----------------------------------------------------------------------------
+#  This file is part of FlyingWaves TTS Pro.
+#  Licensed under the GNU General Public License v3.0 or later.
+#  SPDX-License-Identifier: GPL-3.0-or-later
+#  Full license: licenses/GPL-3.0.txt
+# ============================================================================
+
+$ErrorActionPreference = 'Stop'
 $env:PYTHONDONTWRITEBYTECODE = '1'
 $env:PIP_NO_CACHE_DIR = '1'
 $env:PIP_DISABLE_PIP_VERSION_CHECK = '1'

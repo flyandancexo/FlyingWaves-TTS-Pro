@@ -1,4 +1,4 @@
-FlyingWaves TTS Pro V3.2.19 - Third-Party Notices
+FlyingWaves TTS Pro V3.2.20 - Third-Party Notices
 =============================================
 
 This project integrates or uses software/resources from third parties. Their
@@ -43,8 +43,8 @@ Piper 1.6.1
 
 Piper voice/model resources
   Upstream catalog: rhasspy/piper-voices.
-  FlyingWaves V3.2.19 provisions only the 21 selected voice IDs configured by
-  the application and dependency scripts. Individual voice datasets/models may have licenses that
+  FlyingWaves V3.2.20 provisions only the 17 selected voice IDs documented in
+  docs/README.txt. Individual voice datasets/models may have licenses that
   differ from Piper itself. The Piper dependency script downloads each selected
   voice's upstream MODEL_CARD into licenses/piper-voices when available. Review
   those records before redistributing a release containing voice weights.
@@ -76,7 +76,7 @@ eSpeak NG / pcaudiolib
   ZipVoice's downloaded model package also includes its own eSpeak NG data.
   Piper's official Windows wheel includes its Piper text frontend/runtime data.
 
-Portable Python / Misaki Chinese and Japanese G2P / Jieba / Cutlet
+Portable Python / Misaki Chinese and Japanese G2P / Jieba / Cutlet 0.5.2
   Project-local runtime used for Kokoro's dedicated Chinese and Japanese G2P
   frontends. Chinese uses Misaki ZHG2P. Japanese V3.2.17_V_006 and later uses
   Misaki Cutlet directly; do not replace it with an ambiguous JAG2P default or
