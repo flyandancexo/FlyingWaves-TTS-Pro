@@ -1,0 +1,89 @@
+FlyingWaves TTS Pro V3.2.19 - Third-Party Notices
+=============================================
+
+This project integrates or uses software/resources from third parties. Their
+upstream licenses remain controlling for those components.
+
+Kokoro model / voice resources
+  Review the license terms distributed by the selected Kokoro model and voices.
+
+kokoro.cpp
+  Upstream: simonfxr/kokoro.cpp
+  Downloaded by 1_dependencies.bat at the pinned revision recorded in metadata.
+
+ZipVoice
+  Upstream: k2-fsa/ZipVoice
+  FlyingWaves uses the ZipVoice English/Chinese Distill INT8 model through the
+  sherpa-onnx offline TTS runtime. 1_dependencies.bat downloads a copy of the
+  upstream ZipVoice license to licenses/ZipVoice_LICENSE.txt.
+
+KittenTTS 0.8.1
+  Upstream: KittenML/KittenTTS
+  License: Apache License 2.0.
+  FlyingWaves provisions the official Python wheel in a separate project-local
+  runtime and invokes it behind the existing isolated TTS worker boundary.
+  1_dependencies.bat downloads the upstream license to
+  licenses/KittenTTS_LICENSE.txt.
+
+KittenTTS model resources
+  Official KittenML repositories used by FlyingWaves:
+    KittenML/kitten-tts-mini-0.8
+    KittenML/kitten-tts-micro-0.8
+    KittenML/kitten-tts-nano-0.8-fp32
+  These model repositories identify their license as Apache License 2.0.
+  The Nano INT8 model is intentionally not provisioned by this release.
+
+Piper 1.6.1
+  Upstream: OHF-Voice/piper1-gpl
+  License: GNU GPL version 3.
+  FlyingWaves provisions the official Windows AMD64 Python wheel in a separate
+  project-local CPython runtime and invokes it behind the existing isolated TTS
+  worker boundary. 1_dependencies.bat downloads the upstream COPYING file to
+  licenses/Piper_LICENSE.txt.
+
+Piper voice/model resources
+  Upstream catalog: rhasspy/piper-voices.
+  FlyingWaves V3.2.19 provisions only the 21 selected voice IDs configured by
+  the application and dependency scripts. Individual voice datasets/models may have licenses that
+  differ from Piper itself. The Piper dependency script downloads each selected
+  voice's upstream MODEL_CARD into licenses/piper-voices when available. Review
+  those records before redistributing a release containing voice weights.
+
+sherpa-onnx
+  Upstream: k2-fsa/sherpa-onnx
+  The official prebuilt Windows x64 TTS runtime is downloaded by
+  1_dependencies.bat for ZipVoice inference. A copy of the upstream license is
+  downloaded to licenses/sherpa-onnx_LICENSE.txt.
+
+Qt 6
+  Copyright The Qt Company Ltd. and contributors.
+
+LAME
+  Used to encode the existing PCM buffer as MP3.
+
+FFmpeg
+  The MSYS2 UCRT64 ffmpeg executable is deployed for M4A/AAC export from the
+  existing PCM buffer. FFmpeg and its packaged libraries retain upstream terms.
+
+CMU Pronouncing Dictionary (CMUdict)
+  General American pronunciation/stress lexicon for the independent IPA feature.
+
+Britfone
+  British RP / Standard Southern British IPA pronunciation lexicon.
+
+eSpeak NG / pcaudiolib
+  Used by kokoro.cpp for the eSpeak-backed language paths and IPA fallback.
+  ZipVoice's downloaded model package also includes its own eSpeak NG data.
+  Piper's official Windows wheel includes its Piper text frontend/runtime data.
+
+Portable Python / Misaki Chinese and Japanese G2P / Jieba / Cutlet
+  Project-local runtime used for Kokoro's dedicated Chinese and Japanese G2P
+  frontends. Chinese uses Misaki ZHG2P. Japanese V3.2.17_V_006 and later uses
+  Misaki Cutlet directly; do not replace it with an ambiguous JAG2P default or
+  the pitch-appended PyOpenJTalk path without exact pinned-version validation.
+
+Vulkan / shaderc
+  GPU build/runtime support for Kokoro through MSYS2 UCRT64 and the user's Vulkan driver.
+
+GCC / MinGW-w64 runtime
+  Required runtime components are deployed from MSYS2 UCRT64.

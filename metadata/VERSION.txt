@@ -1,0 +1,4 @@
+FlyingWaves TTS Pro V3.2.20
+Build schema: 3.2.20
+Project schema: 3
+Status: V3.2.20 advances the current V3.2.19_V_031 source state to a new application-version milestone. It adds native mono PCM16 WAV export for one-time TTS, Speak pronunciation audio, and queued Task output with no new codec dependency; WAV is selectable and persisted in Audio Output settings alongside MP3 and M4A. MP3 continues to use LAME and M4A continues to use FFmpeg. The About page now presents the polished feature summary including 4 TTS engines, 24 supported languages, 78 built-in voices, ZipVoice cloning, Speak Training, batch projects, WAV/MP3/M4A export, and the GNU GPL-3.0-or-later license. Project schema remains 3. All V3.2.19_V_031 behavior, including maximized startup, Bella default, separate Task progress, fixed-width Task cards, ZipVoice language-scoped profiles, and Speak Training features, is retained. Windows Qt/MSYS2 compilation and live WAV/GUI verification remain required.

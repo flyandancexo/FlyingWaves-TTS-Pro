@@ -1,0 +1,11 @@
+KittenTTS model weights used by FlyingWaves TTS Pro V3.2.16
+
+Official repositories:
+- KittenML/kitten-tts-mini-0.8 (80M)
+- KittenML/kitten-tts-micro-0.8 (40M)
+- KittenML/kitten-tts-nano-0.8-fp32 (15M)
+
+The official KittenML model cards identify these model repositories as Apache-2.0.
+The Nano INT8 model is intentionally not provisioned by FlyingWaves V3.2.16.
+
+Model files are downloaded by 1_dependencies.bat and are not included in the source ZIP.

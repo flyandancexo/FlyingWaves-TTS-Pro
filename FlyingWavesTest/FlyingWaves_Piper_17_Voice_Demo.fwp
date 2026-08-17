@@ -1,0 +1,178 @@
+{
+    "schema": 3,
+    "type": "FlyingWavesTTSProject",
+    "applicationVersion": "3.2.19",
+    "content": "queue",
+    "tasks": [
+        {
+            "text": "Nắng sớm dịu dàng rơi trên dòng sông yên tĩnh.",
+            "engine": "piper",
+            "language": "vi_VN",
+            "voice": "vi_VN-vais1000-medium",
+            "voiceName": "🦋 VAIS1000 (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "아침 햇살이 고요한 강물 위에 부드럽게 내려앉아요.",
+            "engine": "piper",
+            "language": "ko_KR",
+            "voice": "ko_KR-kss-medium",
+            "voiceName": "🦋 KSS (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "صبح کی نرم روشنی خاموش دریا پر اترتی ہے۔",
+            "engine": "piper",
+            "language": "ur_PK",
+            "voice": "ur_PK-aegis_female-medium",
+            "voiceName": "🦋 Aegis (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "പ്രഭാത വെളിച്ചം ശാന്തമായ നദിയിൽ മൃദുവായി വീഴുന്നു.",
+            "engine": "piper",
+            "language": "ml_IN",
+            "voice": "ml_IN-meera-medium",
+            "voiceName": "🦋 Meera (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Cahaya pagi lembut menari di atas sungai tenang.",
+            "engine": "piper",
+            "language": "id_ID",
+            "voice": "id_ID-news_tts-medium",
+            "voiceName": "🦋 News TTS (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Утренний свет тихо ложится на спокойную реку.",
+            "engine": "piper",
+            "language": "ru_RU",
+            "voice": "ru_RU-irina-medium",
+            "voiceName": "🦋 Irina (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Ранкове світло тихо лягає на спокійну ріку.",
+            "engine": "piper",
+            "language": "uk_UA",
+            "voice": "uk_UA-tetiana-high",
+            "voiceName": "🦋 Tetiana (High)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "نور صبح آرام روی رودخانه خاموش می‌نشیند.",
+            "engine": "piper",
+            "language": "fa_IR",
+            "voice": "fa_IR-gyro-medium",
+            "voiceName": "🍀 Gyro (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "ضوء الصباح ينساب برفق فوق النهر الهادئ.",
+            "engine": "piper",
+            "language": "ar_JO",
+            "voice": "ar_JO-kareem-medium",
+            "voiceName": "🍀 Kareem (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "დილის სინათლე მშვიდ მდინარეზე ნაზად ეშვება.",
+            "engine": "piper",
+            "language": "ka_GE",
+            "voice": "ka_GE-natia-medium",
+            "voiceName": "🦋 Natia (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Poranne światło miękko spływa na spokojną rzekę.",
+            "engine": "piper",
+            "language": "pl_PL",
+            "voice": "pl_PL-gosia-medium",
+            "voiceName": "🦋 Gosia (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Morgonljuset faller mjukt över den stilla floden.",
+            "engine": "piper",
+            "language": "sv_SE",
+            "voice": "sv_SE-alma-medium",
+            "voiceName": "🦋 Alma (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Утринната светлина тихо пада върху спокойната река.",
+            "engine": "piper",
+            "language": "bg_BG",
+            "voice": "bg_BG-dimitar-medium",
+            "voiceName": "🍀 Dimitar (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Morgenlicht fällt sanft über den stillen Fluss.",
+            "engine": "piper",
+            "language": "de_DE",
+            "voice": "de_DE-thorsten-high",
+            "voiceName": "🍀 Thorsten (High)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "La lumière du matin glisse doucement sur la rivière.",
+            "engine": "piper",
+            "language": "fr_FR",
+            "voice": "fr_FR-siwis-medium",
+            "voiceName": "🦋 Siwis (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "ఉదయపు వెలుగు నిశ్శబ్ద నదిపై మృదువుగా పడుతోంది.",
+            "engine": "piper",
+            "language": "te_IN",
+            "voice": "te_IN-maya-medium",
+            "voiceName": "🦋 Maya (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "A reggeli fény lágyan hull a csendes folyóra.",
+            "engine": "piper",
+            "language": "hu_HU",
+            "voice": "hu_HU-anna-medium",
+            "voiceName": "🦋 Anna (Medium)",
+            "model": "Piper",
+            "backend": 1,
+            "speed": 1.0
+        }
+    ]
+}

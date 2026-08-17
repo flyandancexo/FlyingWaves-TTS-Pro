@@ -1,0 +1,538 @@
+{
+    "schema": 3,
+    "type": "FlyingWavesTTSProject",
+    "applicationVersion": "3.2.19",
+    "content": "queue",
+    "tasks": [
+        {
+            "text": "Morning light gathers softly along the quiet river.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_heart",
+            "voiceName": "🌸 Heart 🍒",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Wildflowers wake beneath a sky washed with gold.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_bella",
+            "voiceName": "🌸 Bella 🍓",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Rain taps gently while distant windows begin glowing.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_nicole",
+            "voiceName": "🌸 Nicole 🎧",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Moonlit clouds drift slowly beyond the sleeping hills.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_aoede",
+            "voiceName": "🌸 Aoede",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Every small star carries a secret through darkness.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_kore",
+            "voiceName": "🌸 Kore",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Soft winds carry spring across the open meadow.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_sarah",
+            "voiceName": "🌸 Sarah",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Blue horizons open where the sea meets silence.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_sky",
+            "voiceName": "🌸 Sky",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "A silver dawn rises over patient mountains.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_jessica",
+            "voiceName": "🌸 Jessica",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Clear water remembers every stone beneath its song.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_river",
+            "voiceName": "🌸 River 🍏",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Night blooms quietly under a thousand distant stars.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_nova",
+            "voiceName": "🌸 Nova 🍏",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Golden leaves turn slowly in the autumn air.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "af_alloy",
+            "voiceName": "🌸 Alloy 🍏",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Thunder fades, leaving the valley bright and still.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_fenrir",
+            "voiceName": "⚽ Fenrir",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Sunrise warms the road beyond the old forest.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_michael",
+            "voiceName": "⚽ Michael",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Fireflies dance where summer grass meets evening shadows.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_puck",
+            "voiceName": "⚽ Puck",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Quiet footsteps echo beneath the ancient cedar trees.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_echo",
+            "voiceName": "⚽ Echo",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "The ocean breathes beneath a pale winter moon.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_adam",
+            "voiceName": "⚽ Adam",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Warm lanterns glow beside the snowy village path.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_santa",
+            "voiceName": "⚽ Santa",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Morning birds scatter music across the waking garden.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_eric",
+            "voiceName": "⚽ Eric 🍋",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Clouds part slowly above the green northern fields.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_liam",
+            "voiceName": "⚽ Liam 🍋",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Dark pines whisper softly beneath the rising stars.",
+            "engine": "kokoro",
+            "language": "en-us",
+            "voice": "am_onyx",
+            "voiceName": "⚽ Onyx 🍋",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Rose petals drift across the quiet garden wall.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bf_isabella",
+            "voiceName": "🌷 Isabella 🍒",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Early mist rests lightly over the sleeping harbour.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bf_alice",
+            "voiceName": "🌷 Alice",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "A gentle bell rings beyond the green valley.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bf_lily",
+            "voiceName": "🌷 Lily",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Autumn rain polishes every stone along the lane.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bf_emma",
+            "voiceName": "🌷 Emma",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Evening settles softly over fields of silver wheat.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bm_fable",
+            "voiceName": "🚀 Fable",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Old oaks stand quietly beneath the changing sky.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bm_george",
+            "voiceName": "🚀 George",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Distant waves roll calmly toward the moonlit shore.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bm_lewis",
+            "voiceName": "🚀 Lewis",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Winter sunlight glows through the cathedral windows.",
+            "engine": "kokoro",
+            "language": "en-gb",
+            "voice": "bm_daniel",
+            "voiceName": "🚀 Daniel",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "清晨的阳光轻轻落在安静的河面上。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zf_xiaobei",
+            "voiceName": "🌻 Xiaobei",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "春风穿过花园，带来温柔的花香。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zf_xiaoxiao",
+            "voiceName": "🌻 Xiaoxiao",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "月光照着小路，夜色安静而明亮。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zf_xiaoyi",
+            "voiceName": "🌻 Xiaoyi 🍭",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "远山披着薄雾，天空慢慢变蓝。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zf_xiaoni",
+            "voiceName": "🌻 Xiaoni 四川",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "海浪轻轻靠岸，星光落在水面。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zm_yunyang",
+            "voiceName": "🍌 Yunyang",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "秋叶随风旋转，落在古老石阶上。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zm_yunjian",
+            "voiceName": "🍌 Yunjian 🐼",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "雨后的城市闪着清澈温暖的光。",
+            "engine": "kokoro",
+            "language": "zh",
+            "voice": "zm_yunxia",
+            "voiceName": "🍌 Yunxia",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "朝の光が静かな川面をやさしく照らします。",
+            "engine": "kokoro",
+            "language": "ja",
+            "voice": "jf_alpha",
+            "voiceName": "💐 Alpha",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "春の風が花の香りを遠くまで運びます。",
+            "engine": "kokoro",
+            "language": "ja",
+            "voice": "jf_gongitsune",
+            "voiceName": "💐 Gongitsune",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "月明かりが小さな道を銀色に染めます。",
+            "engine": "kokoro",
+            "language": "ja",
+            "voice": "jf_tebukuro",
+            "voiceName": "💐 Tebukuro",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "雨上がりの空に新しい虹が静かに広がります。",
+            "engine": "kokoro",
+            "language": "ja",
+            "voice": "jf_nezumi",
+            "voiceName": "💐 Nezumi",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "星の光が眠る町をそっと包みます。",
+            "engine": "kokoro",
+            "language": "ja",
+            "voice": "jm_kumo",
+            "voiceName": "🍌 Kumo",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "सुबह की रोशनी शांत नदी पर धीरे उतरती है।",
+            "engine": "kokoro",
+            "language": "hi",
+            "voice": "hf_alpha",
+            "voiceName": "🌼 Alpha",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "ठंडी हवा फूलों की खुशबू दूर तक ले जाती है।",
+            "engine": "kokoro",
+            "language": "hi",
+            "voice": "hf_beta",
+            "voiceName": "🌼 Beta",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "चाँदनी पुराने रास्ते को चुपचाप चमका रही है।",
+            "engine": "kokoro",
+            "language": "hi",
+            "voice": "hm_omega",
+            "voiceName": "🥕 Omega",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "बारिश के बाद आसमान फिर साफ मुस्कुराता है।",
+            "engine": "kokoro",
+            "language": "hi",
+            "voice": "hm_psi",
+            "voiceName": "🥕 Psi",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "La mañana dorada despierta lentamente sobre el mar.",
+            "engine": "kokoro",
+            "language": "es",
+            "voice": "ef_dora",
+            "voiceName": "🌼 Dora",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Las estrellas guardan silencio sobre las montañas dormidas.",
+            "engine": "kokoro",
+            "language": "es",
+            "voice": "em_santa",
+            "voiceName": "🥕 Santa",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Una brisa suave lleva perfume de flores lejanas.",
+            "engine": "kokoro",
+            "language": "es",
+            "voice": "em_alex",
+            "voiceName": "🥕 Alex",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "La lumière du matin caresse doucement les vieux arbres.",
+            "engine": "kokoro",
+            "language": "fr-fr",
+            "voice": "ff_siwis",
+            "voiceName": "🌷 Siwis",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "La luce dorata danza piano sulle colline verdi.",
+            "engine": "kokoro",
+            "language": "it",
+            "voice": "if_sara",
+            "voiceName": "🌼 Sara",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Il vento della sera porta profumo di mare.",
+            "engine": "kokoro",
+            "language": "it",
+            "voice": "im_nicola",
+            "voiceName": "🥕 Nicola",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "A manhã dourada desperta devagar sobre o oceano.",
+            "engine": "kokoro",
+            "language": "pt-br",
+            "voice": "pf_dora",
+            "voiceName": "🌼 Dora",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Estrelas silenciosas brilham acima das montanhas adormecidas.",
+            "engine": "kokoro",
+            "language": "pt-br",
+            "voice": "pm_alex",
+            "voiceName": "🥕 Alex",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        },
+        {
+            "text": "Uma brisa leve leva perfume das flores distantes.",
+            "engine": "kokoro",
+            "language": "pt-br",
+            "voice": "pm_santa",
+            "voiceName": "🥕 Santa",
+            "model": "Kokoro F16",
+            "backend": 1,
+            "speed": 1.0
+        }
+    ]
+}

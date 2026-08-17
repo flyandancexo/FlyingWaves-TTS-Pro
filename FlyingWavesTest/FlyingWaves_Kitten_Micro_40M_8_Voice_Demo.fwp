@@ -1,0 +1,96 @@
+{
+    "schema": 3,
+    "type": "FlyingWavesTTSProject",
+    "applicationVersion": "3.2.19",
+    "content": "queue",
+    "tasks": [
+        {
+            "text": "Soft morning light dances across the quiet lake.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Bella",
+            "voiceName": "🌸 Bella 🍒",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "Wild roses open beneath the gentle summer rain.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Rosie",
+            "voiceName": "🌸 Rosie 🍉",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "Tiny stars shimmer above the sleeping blue valley.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Kiki",
+            "voiceName": "🌸 Kiki 🍭",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "Moonlight settles softly across the silver garden path.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Luna",
+            "voiceName": "🌸 Luna",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "Warm sunlight breaks through clouds above the forest.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Jasper",
+            "voiceName": "⚽ Jasper",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "Ocean winds carry distant songs toward the shore.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Bruno",
+            "voiceName": "⚽ Bruno",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "Amber leaves drift slowly through the evening air.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Hugo",
+            "voiceName": "⚽ Hugo",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        },
+        {
+            "text": "A bright horizon waits beyond the silent hills.",
+            "engine": "kitten",
+            "language": "en-us",
+            "voice": "Leo",
+            "voiceName": "⚽ Leo",
+            "model": "Kitten Micro 40M",
+            "backend": 1,
+            "speed": 1.0,
+            "modelId": "KittenML/kitten-tts-micro-0.8"
+        }
+    ]
+}
